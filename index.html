@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Веб-программирование 2</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header class="page-header">
+        <h1>Моя страница</h1>
+        <button class="menu-button" type="button" aria-expanded="false">Меню</button>
+        <nav class="navigation">
+            <a href="#about">О себе</a>
+            <a href="#films">Фильмы</a>
+            <a href="#contacts">Контакты</a>
+        </nav>
+    </header>
+
+    <main>
+        <div class="content">
+            <section class="content-left" id="about">
+                <h2>О себе</h2>
+                <p>
+                    Я люблю <b>читать книги</b>, играть в компьютерные игры
+                    и гулять на свежем воздухе. Мне нравится смотреть фильмы
+                    и проводить время с друзьями. Очень люблю животных,
+                    мягкие игрушки и милые вещи.
+                </p>
+
+                <h2 id="films">Какие фильмы мне нравятся</h2>
+                <ul>
+                    <li>Гарри Поттер</li>
+                    <li>Как приручить дракона</li>
+                    <li>Ходячий замок</li>
+                    <li>Рататуй</li>
+                </ul>
+
+                <h2>Какая музыка мне нравится</h2>
+                <ol>
+                    <li>Поп-музыка</li>
+                    <li>Рок</li>
+                    <li>Инди</li>
+                    <li>Электронная музыка</li>
+                </ol>
+            </section>
+
+            <aside class="content-right" id="contacts">
+                <h2>Как связаться со мной</h2>
+                <p><a href="https://vk.com">ВКонтакте</a></p>
+                <p><a href="https://t.me">Telegram</a></p>
+
+                <button id="showHelp" type="button">Показать подсказку</button>
+                <p id="help" hidden>Заполните форму, и я отвечу вам.</p>
+            </aside>
+        </div>
+
+        <section class="form-section">
+            <h2>Форма обратной связи</h2>
+            <form id="contactForm" novalidate>
+                <div class="field">
+                    <label for="name">Имя</label>
+                    <input id="name" name="name" type="text">
+                    <span class="error"></span>
+                </div>
+
+                <div class="field">
+                    <label for="email">E-mail</label>
+                    <input id="email" name="email" type="email">
+                    <span class="error"></span>
+                </div>
+
+                <div class="field">
+                    <label for="phone">Телефон</label>
+                    <input id="phone" name="phone" type="tel">
+                    <span class="error"></span>
+                </div>
+
+                <div class="field">
+                    <label for="message">Сообщение</label>
+                    <textarea id="message" name="message" maxlength="500"></textarea>
+                    <span class="error"></span>
+                    <span id="counter">0 / 500</span>
+                </div>
+
+                <div class="field consent-field">
+                    <label>
+                        <input id="consent" name="consent" type="checkbox">
+                        Согласие на обработку данных
+                    </label>
+                    <span class="error"></span>
+                </div>
+
+                <button type="submit">Отправить</button>
+                <p id="successMessage" class="success" role="status"></p>
+            </form>
+        </section>
+    </main>
+</body>
+</html>
