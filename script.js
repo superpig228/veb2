@@ -79,7 +79,7 @@ const rules = {
 const fields = form.querySelectorAll("[name]");
 
 function showFieldError(field, error) {
-    const errorElement = field.parentElement.querySelector(".error");
+    const errorElement = field.closest(".field").querySelector(".error");
     errorElement.textContent = error;
     field.classList.toggle("invalid", Boolean(error));
 }
